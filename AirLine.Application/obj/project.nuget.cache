@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "I6wc6PEOqUo=",
+  "success": true,
+  "projectFilePath": "D:\\.Net\\AirLineSystem\\AirLine.Application\\AirLine.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\thath\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.3\\microsoft.extensions.dependencyinjection.abstractions.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
